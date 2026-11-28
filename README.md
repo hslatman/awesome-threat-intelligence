@@ -634,6 +634,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://threatcrush.com/traffic" target="_blank">ThreatCrush community blocklist</a>
+        </td>
+        <td>
+            Attack sources detected by ThreatCrush server daemons (SSH brute force, web exploit probes, scanners, password-reset and signup abuse), published only when independent reporters agree or a source keeps hitting at high severity. Free plain-text list, one IP per line, updated hourly: <a href="https://threatcrush.com/api/traffic/public.txt" target="_blank">public.txt</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://threatfeeds.io" target="_blank">threatfeeds.io</a>
         </td>
         <td>
