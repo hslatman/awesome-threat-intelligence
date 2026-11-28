@@ -333,6 +333,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://ipgeolocation.io/integrations/ipgeolocation-io-mcp" target="_blank">IPGeolocation.io MCP Server</a>
+        </td>
+        <td>
+            Investigate an IP address from an alert with IP geolocation and security data. A free lookup returns the location, basic ASN information, time zone and currency. Paid plans add VPN, proxy, Tor, bot, hosting and spam detection. They also identify the company and network prefix and show where to report abuse.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt" target="_blank">IPsum</a>
         </td>
         <td>
