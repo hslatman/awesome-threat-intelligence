@@ -818,6 +818,10 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
 
 <table>
     <tr>
+        <td><a href="https://adversemonitor.com/scan" target="_blank">AdverseMonitor</a></td>
+        <td>Offers a free domain lookup against collected ransomware, extortion and breach claims. Paid plans monitor domains and notify analysts when new records match.</td>
+    </tr>
+    <tr>
         <td>
             <a href="https://github.com/abusesa/abusehelper" target="_blank">AbuseHelper</a>
         </td>
