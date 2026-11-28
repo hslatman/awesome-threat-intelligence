@@ -357,6 +357,14 @@ Continuously updated and inform your business or clients about risks and implica
     </tr>
     <tr>
         <td>
+            <a href="https://raw.githubusercontent.com/BlessedRebuS/Krawl/main/banlist.txt" target="_blank">Krawl IP Banlist</a>
+        </td>
+        <td>
+            Plain-text list of IPv4 addresses classified as attackers by <a href="https://github.com/BlessedRebuS/Krawl" target="_blank">Krawl</a>, an open-source web honeypot. Updated weekly.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://majestic.com/reports/majestic-million" target="_blank">Majestic Million</a>
         </td>
         <td>
