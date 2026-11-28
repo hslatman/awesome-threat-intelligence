@@ -147,6 +147,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
             Cyware’s Threat Intelligence feeds brings to you the valuable threat data from a wide range of open and trusted sources to deliver a consolidated stream of valuable and actionable threat intelligence. Our threat intel feeds are fully compatible with STIX 1.x and 2.0, giving you the latest information on malicious malware hashes, IPs and domains uncovered across the globe in real-time.
         </td>
     </tr>
+	<tr>
+        <td>
+            <a href="https://flawdb.com/" target="_blank">FlawDB</a>
+        </td>
+        <td>
+            Aggregated vulnerability intelligence combining CVE, NVD, GitHub Security Advisories and OSV with CISA KEV and EPSS enrichment. Provides deduplicated vulnerability records, RSS feeds, a JSON API and a remote MCP server.
+        </td>
+    </tr>
     <tr>
         <td>
             <a href="https://dataplane.org/" target="_blank">DataPlane.org</a>
