@@ -340,6 +340,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
         </td>
     </tr>
     <tr>
+        <td>
+            <a href="https://ipwhois.net/blacklist" target="_blank">IPWHOIS.net Blacklist</a>
+        </td>
+        <td>
+            Community IP blacklist built from Fail2Ban reports, honeypots and public feeds, with a confidence score per IP, a free API and a Fail2Ban integration.
+        </td>
+    </tr>
+    <tr>
 	<td>
             <a href="https://jamesbrine.com.au" target="_blank">James Brine Threat Intelligence Feeds</a>
         </td>
