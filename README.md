@@ -1308,6 +1308,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/karany97/destiny" target="_blank">Destiny</a>
+        </td>
+        <td>
+            Zero-dependency MIT MCP server and local workspace providing offline CycloneDX 1.6 / SPDX SBOM auditing, C2PA JUMBF verification, and CVE-2021-42574 Trojan Source scanning.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Neo23x0/Fenrir" target="_blank">Fenrir</a>
         </td>
         <td>
