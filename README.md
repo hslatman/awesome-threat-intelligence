@@ -21,6 +21,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
 <table>
     <tr>
         <td>
+            <a href="https://github.com/2workly/ioc-reports" target="_blank">2Workly IOC Reports</a>
+        </td>
+        <td>
+            Indicators of compromise (CSV/JSON) and detection rules (Sigma, YARA, KQL, Splunk SPL) distilled from public vendor threat research. Research credited to the original vendors; data CC0, rules MIT.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.abuseipdb.com/" target="_blank">AbuseIPDB</a>
         </td>
         <td>
