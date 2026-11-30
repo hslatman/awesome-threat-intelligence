@@ -29,6 +29,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://aisciencetracker.org/security.html" target="_blank">AI Science Tracker - Global Vulnerability Dataset</a>
+        </td>
+        <td>
+            Open dataset of about 470,000 CVEs and advisories joined from original sources (CVE, NVD, GHSA, OSV), with a flag for vulnerabilities found with AI. Full files on <a href="https://huggingface.co/datasets/marcello-pichini/ai-science-tracker" target="_blank">Hugging Face</a> (CC BY 4.0).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml" target="_blank">APT Groups and Operations</a>
         </td>
         <td>
