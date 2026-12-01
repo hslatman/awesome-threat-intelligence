@@ -37,6 +37,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/beartester34/bearbuilds-honeynet" target="_blank">Bear Builds Honeynet</a>
+        </td>
+        <td>
+            Open dataset of one year (Nov 2025 to Nov 2026) of scrubbed events from a single honeypot sensor, covering SSH, MySQL, VPN and web panels plus emulated AI and developer tools (Ollama, MCP, Docker and Kubernetes APIs). Includes source-IP blocklists and credential wordlists. A fixed snapshot, not a live feed. CC BY 4.0.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.binarydefense.com/banlist.txt" target="_blank">Binary Defense IP Banlist</a>
         </td>
         <td>
