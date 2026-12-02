@@ -1259,6 +1259,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp" target="_blank">CISA KEV and NVD CVE MCP</a>
+        </td>
+        <td>
+            Open-source Model Context Protocol (MCP) server combining the live CISA Known Exploited Vulnerabilities (KEV) catalog and the NIST NVD CVE 2.0 API. Exposes 5 read-only tools for KEV search, recent additions, vendor counts, and CVE lookups, with a free keyless hosted endpoint and <a href="https://www.mcpstamp.com/free-servers/" target="_blank">MCP directory listing</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/mlsecproject/combine" target="_blank">Combine</a>
         </td>
         <td>
