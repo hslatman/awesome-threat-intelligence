@@ -317,6 +317,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://intelliacore.fr/en/" target="_blank">Intelliacore</a>
+        </td>
+        <td>
+            Fraud intelligence platform separating confirmed indicators from licensed public threat lists (websites/URLs with live RDAP, TLS and DNS posture, IBAN bank directories across 11 European &amp; Moroccan jurisdictions, EU VIES VAT &amp; GLEIF LEI, 7-chain crypto wallets including OFAC SDN and 5-chain live RPC, brand lookalike monitoring, and volatile-RAM PDF/EML invoice forensics). Queryable on the web, via REST API (free Sandbox tier), and via a remote Streamable HTTP <a href="https://github.com/HamzaQai/intelliacore-mcp-afip" target="_blank">MCP server</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.iblocklist.com/lists" target="_blank">I-Blocklist</a>
         </td>
         <td>
