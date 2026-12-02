@@ -141,14 +141,6 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
 <tr>
         <td>
-            <a href="https://cyware.com/community/ctix-feeds" target="_blank">Cyware Threat Intelligence Feeds</a>
-        </td>
-        <td>
-            Cyware’s Threat Intelligence feeds brings to you the valuable threat data from a wide range of open and trusted sources to deliver a consolidated stream of valuable and actionable threat intelligence. Our threat intel feeds are fully compatible with STIX 1.x and 2.0, giving you the latest information on malicious malware hashes, IPs and domains uncovered across the globe in real-time.
-        </td>
-    </tr>
-    <tr>
-        <td>
             <a href="https://dataplane.org/" target="_blank">DataPlane.org</a>
         </td>
         <td>
@@ -537,10 +529,10 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
-            <a href="https://isc.sans.edu/suspicious_domains.html" target="_blank">SANS ICS Suspicious Domains</a>
+            <a href="https://isc.sans.edu/api/recentdomain" target="_blank">SANS ISC Newly Registered Domains (scored)</a>
         </td>
         <td>
-            The Suspicious Domains Threat Lists by <a href="https://isc.sans.edu/suspicious_domains.html" target="_blank">SANS ICS</a> tracks suspicious domains. It offers 3 lists categorized as either <a href="https://isc.sans.edu/feeds/suspiciousdomains_High.txt" target="_blank">high</a>, <a href="https://isc.sans.edu/feeds/suspiciousdomains_Medium.txt" target="_blank">medium</a> or <a href="https://isc.sans.edu/feeds/suspiciousdomains_Low.txt" target="_blank">low</a> sensitivity, where the high sensitivity list has fewer false positives, whereas the low sensitivity list with more false positives. There is also an <a href="https://isc.sans.edu/feeds/suspiciousdomains_whitelist_approved.txt" target="_blank">approved whitelist</a> of domains.<br/>
+            The old SANS ISC Suspicious Domains lists were retired (the third-party feeds they aggregated went away, per the <a href="https://isc.sans.edu/diary/32102" target="_blank">ISC diary, July 2025</a>). The ISC now publishes a daily feed of newly registered domains from CZDS and certificate transparency logs, each scored for suspiciousness (entropy, length, IDN mix, phishing keywords), available through the <a href="https://isc.sans.edu/api/recentdomain" target="_blank">recentdomain API</a>.<br/>
             Finally, there is a suggested <a href="https://isc.sans.edu/block.txt" target="_blank">IP blocklist</a> from <a href="https://dshield.org">DShield</a>.
         </td>
     </tr>
@@ -1028,22 +1020,6 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
     </tr>
     <tr>
         <td>
-            <a href="https://github.com/Lookingglass/opentpx/" target="_blank">Open Threat Partner eXchange</a>
-        </td>
-        <td>
-            The Open Threat Partner eXchange (OpenTPX) consists of an open-source format and tools for exchanging machine-readable threat intelligence and network security operations data. It is a JSON-based format that allows sharing of data between connected systems.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <a href="https://community.riskiq.com/" target="_blank">PassiveTotal</a>
-        </td>
-        <td>
-            The PassiveTotal platform offered by RiskIQ is a threat-analysis platform which provides analysts with as much data as possible in order to prevent attacks before they happen. Several types of solutions are offered, as well as integrations (APIs) with other systems.
-        </td>
-    </tr>
-    <tr>
-        <td>
             <a href="https://pulsedive.com/" target="_blank">Pulsedive</a>
         </td>
         <td>
@@ -1134,22 +1110,6 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
         </td>
         <td>
 		TypeDB Data - CTI is an open source threat intelligence platform for organisations to store and manage their cyber threat intelligence (CTI) knowledge. It enables threat intel professionals to bring together their disparate CTI information into one database and find new insights about cyber threats. This repository provides a schema that is based on STIX2, and contains MITRE ATT&CK as an example dataset to start exploring this threat intelligence platform. More in this <a href="https://blog.vaticle.com/introducing-a-knowledge-graph-for-cyber-threat-intelligence-with-typedb-bdb559a92d2a" target="_blank">blog post</a>.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <a href="https://beta.virusbay.io/" target="_blank">VirusBay</a>
-        </td>
-        <td>
-            VirusBay is a web-based, collaboration platform that connects security operations center (SOC) professionals with relevant malware researchers.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <a href="https://github.com/brianwarehime/threatnote" target="_blank">threatnote.io</a>
-        </td>
-        <td>
-            The new and improved threatnote.io - A tool for CTI analysts and teams to manage intel requirements, reporting, and CTI processes in an all-in-one platform
         </td>
     </tr>
     <tr>
@@ -1476,14 +1436,6 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
-            <a href="https://github.com/KasperskyLab/klara" target="_blank">KLara</a>
-        </td>
-        <td>
-            KLara, a distributed system written in Python, allows researchers to scan one or more Yara rules over collections with samples, getting notifications by e-mail as well as the web interface when scan results are ready.
-        </td>
-    </tr>
-    <tr>
-        <td>
             <a href="https://github.com/TAXIIProject/libtaxii" target="_blank">libtaxii</a>
         </td>
         <td>
@@ -1645,14 +1597,6 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
-            <a href="https://github.com/0x4d31/sqhunter" target="_blank">sqhunter</a>
-        </td>
-        <td>
-            Threat hunter based on osquery, Salt Open and Cymon API. It can query open network sockets and check them against threat intelligence sources
-        </td>
-    </tr>
-    <tr>
-        <td>
             <a href="https://github.com/SecurityRiskAdvisors/sra-taxii2-server" target="_blank">SRA TAXII2 Server</a>
         </td>
         <td>
@@ -1689,14 +1633,6 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
         </td>
         <td>
             Allows you to test your TAXII environment by connecting to the provided services and performing the different functions as written in the TAXII specifications.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <a href="https://github.com/jpsenior/threataggregator" target="_blank">threataggregator</a>
-        </td>
-        <td>
-            ThreatAggregrator aggregates security threats from a number of online sources, and outputs to various formats, including CEF, Snort and IPTables rules.
         </td>
     </tr>
     <tr>
