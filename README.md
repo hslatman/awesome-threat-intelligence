@@ -309,6 +309,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory" target="_blank">Infra EOL &amp; CISA KEV Directory</a>
+        </td>
+        <td>
+            MIT-licensed, machine-readable JSON and CSV dataset of End-of-Life schedules for 36 enterprise infrastructure software products (190 release cycles) paired with 19 CISA Known Exploited Vulnerabilities (KEV) baseline mappings. Includes vendor lifecycle metadata, affected release branches, fixed-in versions, and ransomware exploitation indicators compiled from official vendor policies, endoflife.date, and CISA KEV.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://labs.inquest.net" target="_blank">InQuest Labs</a>
         </td>
         <td>
