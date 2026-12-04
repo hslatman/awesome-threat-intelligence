@@ -128,7 +128,7 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
             <a href="https://app.crowdsec.net/" target="_blank">CrowdSec Console</a>
         </td>
         <td>
-            The largest crowd-sourced CTI, updated in near real-time, thanks to CrowdSec a next-gen, open-source, free, and collaborative IDS/IPS software. <a href="https://crowdsec.net" target="_blank">CrowdSec</a>  is able to analyze visitor behavior & provide an adapted response to all kinds of attacks. Users can share their alerts about threats with the community and benefit from the network effect. The IP addresses are collected from real attacks and are not coming exclusively from a honeypot network.
+            Crowd-sourced IP reputation from more than 300,000 active <a href="https://crowdsec.net" target="_blank">CrowdSec</a> Security Engines running on real production servers. Look up an IP for free to see if it's malicious and what it has been doing, or enrich alerts through the API. The open-source Security Engine also detects attacks in your logs and web traffic.
         </td>
     </tr>
     <tr>
