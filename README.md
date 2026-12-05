@@ -29,6 +29,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://cybersecurity.acidripp.com/en/research/what-scanners-look-for/" target="_blank">acidripp.com Web Honeypot Observations</a>
+        </td>
+        <td>
+            An anonymized dataset of requests observed on web honeypots, grouped by the resources scanners sought. The <a href="https://cybersecurity.acidripp.com/feed/hunts.json" target="_blank">JSON feed</a> includes a rolling 28-day breakdown and counts for commonly requested paths.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml" target="_blank">APT Groups and Operations</a>
         </td>
         <td>
