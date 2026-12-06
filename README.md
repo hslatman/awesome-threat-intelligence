@@ -1773,6 +1773,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/lidless-labs/vervet" target="_blank">Vervet</a>
+        </td>
+        <td>
+            Open-source network threat hunting engine for Zeek and Suricata logs with explainable per-host risk scoring, beaconing and DNS tunneling detection, and MITRE ATT&amp;CK evidence chains. Source available on <a href="https://github.com/lidless-labs/vervet" target="_blank">GitHub</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/TAXIIProject/yeti" target="_blank">YETI</a>
         </td>
         <td>
