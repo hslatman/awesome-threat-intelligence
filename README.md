@@ -27,7 +27,7 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
             AbuseIPDB is a project dedicated to helping combat the spread of hackers, spammers, and abusive activity on the internet. It's mission is to help make Web safer by providing a central blacklist for webmasters, system administrators, and other interested parties to report and find IP addresses that have been associated with malicious activity online..
         </td>
     </tr>
-	<tr><td><a href="https://github.com/SeaBar26/ai-security-incidents-catalog">AI Security Incidents Catalog</td><td>A catalogued database of 112 AI security incidents, breaches, and AI-enabled hacks, with analysis and defenses. Updated weekly.</td>
+	<tr><td><a href="https://github.com/SeaBar26/ai-security-incidents-catalog" target="_blank">AI Security Incidents Catalog</a></td><td>A catalogued database of 112 AI security incidents, breaches, and AI-enabled hacks, with analysis and defenses. Updated weekly.</td></tr>
     <tr>
         <td>
             <a href="https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml" target="_blank">APT Groups and Operations</a>
