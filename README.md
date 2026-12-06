@@ -1396,6 +1396,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/lidless-labs/intel-workbench" target="_blank">Intel Workbench</a>
+        </td>
+        <td>
+            Offline-first browser workbench for Analysis of Competing Hypotheses (ACH), Diamond Model analysis, vendored MITRE ATT&amp;CK tagging, cognitive bias checks, and ICD 203 confidence scoring. Source available on <a href="https://github.com/lidless-labs/intel-workbench" target="_blank">GitHub</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.fireeye.com/services/freeware/ioc-editor.html" target="_blank">IOC Editor</a>
         </td>
         <td>
