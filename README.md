@@ -1235,6 +1235,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://browserbox.io/go/int-awesome-threat-intelligence?to=evaluate" target="_blank">BrowserBox</a>
+        </td>
+        <td>
+            BrowserBox is a commercial, self-hosted remote browser isolation (RBI) platform for inspecting untrusted URLs, phishing pages, and documents off-endpoint with DLP controls, remote DevTools, Tor routing, and flipbook session recording.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/exp0se/bro-intel-generator" target="_blank">bro-intel-generator</a>
         </td>
         <td>
