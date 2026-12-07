@@ -584,6 +584,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
             SophosLabs Intelix is the threat intelligence platform that powers Sophos products and partners. You can access intelligence based on file hash, url etc. as well as submit samples for analysis. Through REST API's you can easily and quickly add this threat intelligence to your systems.
         </td>
     </tr>
+	    <tr>
+        <td>
+            <a href="https://speculus.co" target="_blank">Speculus</a>
+        </td>
+        <td>
+            Speculus enriches an IP with a risk score, threat actor and malware attribution, proxy/VPN/Tor detection, and geo/ASN data. Available as an API, an offline MMDB, and Splunk and Elastic integrations.
+        </td>
+    </tr>			
     <tr>
         <td>
             <a href="https://spur.us" target="_blank">Spur</a>
