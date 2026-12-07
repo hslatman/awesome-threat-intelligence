@@ -1187,6 +1187,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/xgbtxy/agent-attribution-radar" target="_blank">Agent Attribution Radar</a>
+        </td>
+        <td>
+            Zero-dependency 5-class AI agent behavioral attribution, exact SHAP forensics, and rogue early-warning MCP server &amp; research terminal (MIT). Source available on <a href="https://github.com/xgbtxy/agent-attribution-radar" target="_blank">GitHub</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://bitbucket.org/camp0/aiengine" target="_blank">AIEngine</a>
         </td>
         <td>
