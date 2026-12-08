@@ -261,6 +261,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://globalvisions.it/apps/sbom-cve-auditor/" target="_blank">GlobalVisions Vulnerability Intel</a>
+        </td>
+        <td>
+            GlobalVisions provides a live CVE, CISA KEV, and EPSS enrichment API and free web SBOM auditor (CycloneDX/SPDX) for dependency risk triage and EU Cyber Resilience Act (CRA) checks. The vulnerability intelligence feed is queryable anonymously via preview endpoints on the web, over a JSON REST API (<a href="https://globalvisions.it/agent-data/" target="_blank">Agent Data Hub</a>), and via an open-source <a href="https://github.com/lrnzsp/globalvisions-agent-data-mcp" target="_blank">MCP server</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="http://greynoise.io/" target="_blank">GreyNoise</a>
         </td>
         <td>
