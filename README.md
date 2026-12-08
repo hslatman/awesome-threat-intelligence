@@ -731,6 +731,14 @@ Mrlooquer has created the first threat feed focused on systems with dual stack. 
             Free intelligence source for current and historical DNS information, finding other websites associated with certain IPs, and subdomain knowledge There is a <a href="https://app.validin.com/docs">free API for IP and domain intelligence</a> as well. 
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://secuscan.dannyphan.me/radar/" target="_blank">Zeront</a>
+        </td>
+        <td>
+            An open-source vulnerability radar for patch prioritization. It tracks CISA Known Exploited Vulnerabilities (KEV) updates and selected flaws monitored in Vietnam, with Vietnamese summaries, remediation guidance, and aggregate counts that do not identify individual websites. Public <a href="https://secuscan.dannyphan.me/radar/feed.xml" target="_blank">RSS</a> and <a href="https://secuscan.dannyphan.me/radar/feed.json" target="_blank">JSON</a> feeds are available.
+        </td>
+    </tr>
 </table>
 
 ## Formats
