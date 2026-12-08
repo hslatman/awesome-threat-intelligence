@@ -293,6 +293,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/ryzetv7505/HoneypotFind" target="_blank">HoneypotFind</a>
+        </td>
+        <td>
+            Static analyses, YARA rules and IOC feeds from multi-protocol honeypot captures of IoT, Linux and Android malware campaigns. No binaries are distributed.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/SupportIntelligence/Icewater" target="_blank">Icewater</a>
         </td>
         <td>
