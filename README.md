@@ -1396,6 +1396,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/IMBAwallet/agent-mcp" target="_blank">IMBA Wallet KYT &amp; Agent MCP</a>
+        </td>
+        <td>
+            MIT-licensed MCP server and OpenAPI 3.0.3 integration (<a href="https://api-docs.imbawallet.com/agent" target="_blank">docs</a>) providing Ed25519-signed KYT crypto address risk screening for TRON USDT, Ethereum, and Bitcoin alongside a keyless hosted docs MCP server.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.fireeye.com/services/freeware/ioc-editor.html" target="_blank">IOC Editor</a>
         </td>
         <td>
