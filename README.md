@@ -1779,6 +1779,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
             YETI is a proof-of-concept implementation of TAXII that supports the Inbox, Poll and Discovery services defined by the TAXII Services Specification.
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://x402.fored.id/mcp" target="_blank">OLEG x402 Verification &amp; Security MCP</a>
+        </td>
+        <td>
+            Remote MCP server and HTTP 402 API catalog (175 routes, 343 tools) for automated DNS/TLS, RDAP, email anti-spoofing, HTTP security headers, OSV/CVE dependency, and EVM/Solana contract risk auditing.
+        </td>
+    </tr>
 </table>
 
 
