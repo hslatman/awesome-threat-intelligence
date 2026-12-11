@@ -584,6 +584,12 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
         </td>
         <td>URLhaus is a project from abuse.ch with the goal of sharing malicious URLs that are being used for malware distribution.</td>
     </tr>
+	<tr>
+        <td>
+            <a href="https://vendorhistory.com/" target="_blank">Vendor History</a>
+        </td>
+        <td>Free lookup of public security incidents at 264 software vendors used by small businesses, built from state breach notices (CA, WA, OR, DE), SEC 8-K cyber filings, CISA's Known Exploited Vulnerabilities catalog and Ransomware.live claims (marked unconfirmed). Every record links to its source, data is checked daily and reusable under CC BY 4.0.</td>
+    </tr>
     <tr>
         <td>
             <a href="https://virusshare.com/" target="_blank">VirusShare</a>
