@@ -1179,6 +1179,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
 <table>
     <tr>
         <td>
+            <a href="https://www.500toolbox.com/tools/web/dns-lookup" target="_blank">500Toolbox DNS Lookup</a>
+        </td>
+        <td>
+            Free hosted DNS lookup for checking the DNS records of a domain during an investigation.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/jalewis/actortrackr" target="_blank">ActorTrackr</a>
         </td>
         <td>
