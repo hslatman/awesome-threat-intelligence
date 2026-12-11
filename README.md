@@ -1179,6 +1179,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
 <table>
     <tr>
         <td>
+            <a href="https://abysscan.com" target="_blank">Abysscan</a>
+        </td>
+        <td>
+            Abysscan is a free, MIT-licensed malware sandbox and threat simulation lab. Uploaded files detonate in ephemeral no-network gVisor containers with rule-based severity verdicts and deletion receipts, alongside 60 documented historical attack simulations on Windows and macOS desktops. Source available on <a href="https://github.com/wb1936/abysscan" target="_blank">GitHub</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/jalewis/actortrackr" target="_blank">ActorTrackr</a>
         </td>
         <td>
