@@ -693,6 +693,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://vciy.com/" target="_blank">VCIY</a>
+        </td>
+        <td>
+            Public multi-authority vulnerability intelligence index correlating cvelistV5 CNA, NIST NVD, CISA KEV, FIRST EPSS, and public PoC exploit records across 400,000+ dated CVE receipts, with open <a href="https://vciy.com/kev" target="_blank">CISA KEV tracking</a>, a client-side <a href="https://vciy.com/verify" target="_blank">OpenVEX and CycloneDX VEX verifier</a>, and an open-source <a href="https://github.com/VoxellInc/vciy-mcp" target="_blank">MCP server</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://virusshare.com/" target="_blank">VirusShare</a>
         </td>
         <td>
