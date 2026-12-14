@@ -1773,6 +1773,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://www.yara-x.com/" target="_blank">YARA.X</a>
+        </td>
+        <td>
+            Free browser-based toolkit with IOC extraction, IP and domain intelligence (RDAP, certificate transparency, URLhaus / VirusTotal / AbuseIPDB reputation), Sigma and YARA rule builders, and a command-line explainer mapped to MITRE ATT&amp;CK. Not affiliated with VirusTotal's YARA-X.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/TAXIIProject/yeti" target="_blank">YETI</a>
         </td>
         <td>
