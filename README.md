@@ -515,6 +515,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://quorumproof.com/index-2026/" target="_blank">QuorumProof 2026 MSP Vendor-Failure &amp; Proof Index</a>
+        </td>
+        <td>
+            Public open-JSON cybersecurity benchmark (<a href="https://quorumproof.com/index-2026/data.json" target="_blank">data.json</a>) tracking 510 MSP/RMM/edge CISA KEV entries, 18,340 official regulatory breach filings, 90 SEC Form 8-K Item 1.05 disclosures, a 2,500-domain SMB DMARC posture audit, and 275 RFC 9116 security.txt probes. Free to query and download without signup.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://rescure.fruxlabs.com/" target="_blank">REScure Threat Intel Feed</a>
         </td>
         <td>
