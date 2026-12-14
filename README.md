@@ -594,6 +594,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://vpsding.com/ip/" target="_blank">VPSding IP Lab</a>
+        </td>
+        <td>
+            Free, zero-signup multi-source IP threat and reputation checker fusing 16 open threat lists (AbuseIPDB, IPsum, FireHOL L1-L3, Spamhaus DROP), 9 real-time DNSBLs, 6 external risk engines (Scamalytics, ProxyCheck, IP-API, IPQuery, StopForumSpam, Shodan InternetDB), /24 subnet neighbor pollution, BGP topology, and RDAP.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Yara-Rules/rules" target="_blank">Yara-Rules</a>
         </td>
         <td>
