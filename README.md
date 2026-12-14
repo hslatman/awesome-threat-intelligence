@@ -1596,6 +1596,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://proofile.ai/diligence" target="_blank">Proofile</a>
+        </td>
+        <td>
+            Automated OSINT and public-records due diligence tool that cross-references corporate registries, dissolved predecessor entities, civil litigation, regulatory notices, Wayback domain history, and social footprints for entity and counterparty triage. Offers a free Risk Grade preview with pay-per-report unlocks.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/yahoo/PyIOCe" target="_blank">PyIOCe</a>
         </td>
         <td>
