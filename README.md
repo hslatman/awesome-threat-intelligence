@@ -1637,6 +1637,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://silentsift.com" target="_blank">SilentSift</a>
+        </td>
+        <td>
+            Free browser-based toolkit for extracting and analyzing indicators of compromise. Extracts and defangs IOCs, builds IOC relationship graphs, decodes certificates and JWTs, and generates threat hunting queries (KQL, SPL, Sigma), all locally without uploading files.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/spacepatcher/softrace" target="_blank">Softrace</a>
         </td>
         <td>
