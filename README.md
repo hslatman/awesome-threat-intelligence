@@ -709,6 +709,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://webinstudio-kyb-sanctions-api.thenthenthen.workers.dev/" target="_blank">Webin Studio KYB &amp; OFAC Sanctions API</a>
+        </td>
+        <td>
+            Global corporate KYB and sanctions screening API combining official GLEIF Global LEI (ISO 17442) ownership trees with daily-indexed US Treasury OFAC SDN &amp; Consolidated Non-SDN lists (20,028 entries, 21,342 aliases, and 1,063 sanctioned crypto wallets across 16 networks) plus SHA-256 audit receipts. Supports keyless live previews, a zero-dependency <a href="https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/kyb-sanctions-screener" target="_blank">Python CLI</a>, and a remote MCP server.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Yara-Rules/rules" target="_blank">Yara-Rules</a>
         </td>
         <td>
