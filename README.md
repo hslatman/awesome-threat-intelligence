@@ -1219,6 +1219,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/Domainsun/awesome-scarcity-drop-radar" target="_blank">Awesome Scarcity Drop Radar (CISA KEV CLI)</a>
+        </td>
+        <td>
+            MIT-licensed zero-dependency Node.js 18+ CLI toolkit featuring a direct <a href="https://github.com/Domainsun/awesome-scarcity-drop-radar/blob/main/scripts/check-cisa-kev.mjs" target="_blank">CISA KEV catalog filter</a> (filter by vendor, product, ransomware campaign use, or recency with JSON output) plus daily direct-upstream public snapshots.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/svdwi/BlueBox" target="_blank">BlueBox</a>
         </td>
         <td>
