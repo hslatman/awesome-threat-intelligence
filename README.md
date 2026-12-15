@@ -899,6 +899,14 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
     </tr>
     <tr>
         <td>
+            <a href="https://hellocyberlab.io/" target="_blank">HC IntelLab</a>
+        </td>
+        <td>
+            Threat intelligence workspace for capturing intel from web pages and reports with a browser extension, linking threat actors, malware and observables to their evidence, and mapping behaviour to MITRE ATT&CK. Exports JSON/Markdown, with STIX 2.1 output on paid plans. A free Community plan is available.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.enisa.europa.eu/topics/csirt-cert-services/community-projects/incident-handling-automation" target="_blank">IntelMQ</a>
         </td>
         <td>
