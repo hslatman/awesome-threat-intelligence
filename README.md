@@ -1637,6 +1637,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/MikolajGolowski/sanctionsdb-cli" target="_blank">SanctionsDB CLI</a>
+        </td>
+        <td>
+            Zero-dependency MIT-licensed Node.js CLI for offline screening of entity names, aliases, passports, IMO vessel numbers, and sanctioned crypto wallet addresses against normalized US OFAC SDN/Consolidated, EU FSF, UK FCDO, and UN SC watchlists. Bundles a 500-entity sample dataset with a free browser lookup at <a href="https://sanctionsdb.packpasseu.com" target="_blank">sanctionsdb.packpasseu.com</a> (full commercial SQLite/JSONL/CSV snapshots are paid; operated by techrelis Sp. z o.o.).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/spacepatcher/softrace" target="_blank">Softrace</a>
         </td>
         <td>
