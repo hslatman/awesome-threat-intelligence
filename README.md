@@ -693,6 +693,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://vendorhistory.com/" target="_blank">Vendor History</a>
+        </td>
+        <td>
+            Free lookup of public security incidents at 264 software vendors used by small businesses: state attorney general breach notices (California, Washington, Oregon, Delaware), SEC 8-K Item 1.05 cyber filings, CISA Known Exploited Vulnerabilities and ransomware leak-site claims (marked unconfirmed). Every record links to its source, checked daily. Data is CC BY 4.0.
+        </td>
+    </tr>
+	<tr>
+        <td>
             <a href="https://virusshare.com/" target="_blank">VirusShare</a>
         </td>
         <td>
