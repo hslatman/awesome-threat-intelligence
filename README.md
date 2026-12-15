@@ -1773,6 +1773,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/bergvictor/vimplement-mcp-toolkit" target="_blank">vimplement Threat Intelligence &amp; Sanctions Toolkit</a>
+        </td>
+        <td>
+            MIT-licensed n8n workflows and MCP toolkit for US CISA KEV zero-day and NIST NVD CVE 2.0 monitoring (with ransomware escalation routing), SEC Form 8-K Item 1.05 cyber breach alerts, and US Treasury OFAC SDN sanctions and crypto wallet screening, paired with free zero-signup browser lookups for <a href="https://vimplement-tools.pages.dev/cve-kev-lookup/" target="_blank">CISA KEV/NVD CVE</a> and <a href="https://vimplement-tools.pages.dev/ofac-sanctions-checker/" target="_blank">OFAC SDN</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/TAXIIProject/yeti" target="_blank">YETI</a>
         </td>
         <td>
