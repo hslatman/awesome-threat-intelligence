@@ -1862,6 +1862,14 @@ All kinds of reading material about Threat Intelligence. Includes (scientific) r
     </tr>
     <tr>
         <td>
+            <a href="https://logtriage.app/reports/ip-blocklists/" target="_blank">LogTriage free IP blocklist measurement</a>
+        </td>
+        <td>
+            Monthly measurement of free IP blocklists (IPsum, FireHOL, Spamhaus DROP, blocklist.de, NetAPI, AbuseIPDB and others) against every address that attacked a real internet-facing server: the share of attackers and of attack traffic each list catches, unique contributions and the best combinations. Data under CC BY 4.0.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://ryanstillions.blogspot.nl/2014/04/the-dml-model_21.html" target="_blank">The Detection Maturity Level (DML)</a>
         </td>
         <td>
