@@ -333,6 +333,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://iplogs.com" target="_blank">IPLogs</a>
+        </td>
+        <td>
+            Free VPN, proxy, Tor and datacenter IP detection with evidence, a JSON API, a bulk scanner and CC BY 4.0 datasets.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt" target="_blank">IPsum</a>
         </td>
         <td>
