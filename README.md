@@ -1500,6 +1500,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/impostro/lookalike-variants" target="_blank">lookalike-variants</a>
+        </td>
+        <td>
+            Open-source generator for lookalike-domain variants (typosquat, homoglyph, combosquat) for brand-protection triage, with a registrar abuse-report template.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://bitbucket.org/ssanthosh243/ip-lookup-docker" target="_blank">LookUp</a>
         </td>
         <td>
