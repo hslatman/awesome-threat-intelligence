@@ -891,6 +891,14 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
     </tr>
     <tr>
         <td>
+            <a href="https://darkwiser.com/" target="_blank">Darkwiser</a>
+        </td>
+        <td>
+            Darkwiser is a commercial dark web monitoring and threat intelligence platform that detects leaked credentials, infostealer logs and stolen session tokens tied to an organization's domains, with alerting on dark web and Telegram sources.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.eclecticiq.com/platform" target="_blank">EclecticIQ Platform</a>
         </td>
         <td>
