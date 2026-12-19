@@ -693,6 +693,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://verifeeds.com/cve/" target="_blank">VeriFeeds</a>
+        </td>
+        <td>
+            Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) feed enriched with OSV.dev affected packages and fixed versions, available as a browsable CVE index, REST API, and <a href="https://github.com/XYZyrAI/verifeeds-kev-client" target="_blank">zero-dependency Python CLI/SDK</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://virusshare.com/" target="_blank">VirusShare</a>
         </td>
         <td>
