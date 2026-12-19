@@ -133,6 +133,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://logicencoder.com/cve-exploit-tracker/" target="_blank">CVE Exploit Tracker</a>
+        </td>
+        <td>
+            Free tracker of vulnerabilities exploited in the wild, refreshed every six hours. It joins the CISA Known Exploited Vulnerabilities (KEV) catalog with critical NVD publications and FIRST EPSS scores, ranks them by patch urgency and remediation due date, and has a public page per CVE (exploit references, EPSS history, fixed packages from OSV and Debian/Ubuntu trackers) and per vendor. A <a href="https://github.com/logicencoder/cve-exploit-tracker-overview/blob/main/data/kev-latest.json" target="_blank">JSON list of the latest KEV additions</a> is updated weekly.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.cybercure.ai/" target="_blank">Cyber Cure free intelligence feeds</a>
         </td>
         <td>
