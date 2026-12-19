@@ -139,6 +139,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
             Cyber Cure offers free cyber threat intelligence feeds with lists of IP addresses that are currently infected and attacking on the internet. There are list of urls used by malware and list of hash files of known malware that is currently spreading. CyberCure is using sensors to collect intelligence with a very low false positive rate. Detailed <a href="https://docs.cybercure.ai" target="_blank">documentation</a> is available as well.
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://cyveliq.com/" target="_blank">Cyveliq</a>
+        </td>
+        <td>
+            Free website that brings together advisories and alerts from national cyber agencies (CISA, the UK NCSC, CERT-EU and others), known exploited vulnerabilities, new CVEs with EPSS scores and the threat actors in the news, each linked to its original source. No account needed.
+        </td>
+    </tr>
 <tr>
         <td>
             <a href="https://cyware.com/community/ctix-feeds" target="_blank">Cyware Threat Intelligence Feeds</a>
