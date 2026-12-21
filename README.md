@@ -731,6 +731,14 @@ Mrlooquer has created the first threat feed focused on systems with dual stack. 
             Free intelligence source for current and historical DNS information, finding other websites associated with certain IPs, and subdomain knowledge There is a <a href="https://app.validin.com/docs">free API for IP and domain intelligence</a> as well. 
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://xcelcor.com/research/scam-calls" target="_blank">Xcelcor</a>
+        </td>
+        <td>
+            Plain-English threat and scam intelligence from public sources: exploited flaws (CISA KEV), verified data breaches, FTC phone-complaint rankings and scam alerts — every page cites its sources and is human-reviewed. Free JSON API and MCP server (https://xcelcor.com/developers).
+        </td>
+    </tr>
 </table>
 
 ## Formats
