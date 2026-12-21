@@ -437,6 +437,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://marioradar.com" target="_blank">Mario Radar</a>
+        </td>
+        <td>
+            Mario Radar tracks breaches, compromised packages and known flaws affecting the hosted services and open source packages that software projects depend on, and alerts the projects concerned. Free plan available, with an <a href="https://github.com/SimplibotAI/mario-plugin" target="_blank">open source client</a> (MCP server and GitHub Action).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.opswat.com/developers/threat-intelligence-feed" target="_blank">MetaDefender Cloud</a>
         </td>
         <td>
