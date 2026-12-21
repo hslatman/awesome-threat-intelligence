@@ -277,6 +277,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/grizzlysec/public_feed" target="_blank">Grizzly Community Phishing Feed</a>
+        </td>
+        <td>
+            Grizzly detects phishing pages by loading them in a real browser and analyzing what they show and where they are hosted. The community feed is a free daily list of confirmed phishing hosts; a commercial real-time feed is also available.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://honeydb.io/" target="_blank">HoneyDB</a>
         </td> 
         <td>
