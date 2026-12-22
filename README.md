@@ -53,6 +53,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://blackdome.ai/products/threat-intel" target="_blank">BlackDome</a>
+        </td>
+        <td>
+            Threat intelligence recorded by BlackDome's own honeypots. A free account gives a blocklist of the 1,000 most active attacking IP addresses over seven days, as plain text or JSON, 72 hours behind live. The <a href="https://blackdome.ai/lookup" target="_blank">IP lookup</a> and <a href="https://blackdome.ai/map" target="_blank">attack map</a> need no account, and there is an <a href="https://github.com/blackdome-ai/blackdome-mcp" target="_blank">MCP server</a>. Live data is paid.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://intel.malwaretech.com/" target="_blank">Botnet Tracker</a>
         </td>
         <td>
