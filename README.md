@@ -133,6 +133,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/DONJELESEIN/crypto-threat-sanctions-reference-2026" target="_blank">Crypto Threat &amp; Sanctions Reference</a>
+        </td>
+        <td>
+            CC0-1.0 public-domain cryptocurrency threat intelligence dataset covering multi-jurisdiction sanctioned addresses (OFAC, EU, UKSL, CH-SECO), audited crypto hack records, and SHA-pinned open-source threat feeds in CSV and JSON.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.cybercure.ai/" target="_blank">Cyber Cure free intelligence feeds</a>
         </td>
         <td>
