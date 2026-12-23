@@ -1308,6 +1308,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://diansou.org/" target="_blank">DianSou</a>
+        </td>
+        <td>
+            Free multilingual Telegram OSINT &amp; anti-scam search engine indexing 3.35M+ public channels, groups, and posts, with LightGBM fake-subscriber and impersonation detection, a public JSON API, and an open-source MCP server.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Neo23x0/Fenrir" target="_blank">Fenrir</a>
         </td>
         <td>
