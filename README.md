@@ -570,6 +570,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://solasintel.com/zero-days/" target="_blank">SOLAS Intel</a>
+        </td>
+        <td>
+            Zero-days and exploited vulnerabilities in priority order (P0 to P3), with their sources, exploitation status, proof of concept and fix. The public pages need no account, and new entries are also available as an <a href="https://solasintel.com/share/feed.xml" target="_blank">RSS feed</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.spamhaus.org/" target="_blank">The Spamhaus project</a>
         </td>
         <td>
