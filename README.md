@@ -693,6 +693,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://vetter.sh/" target="_blank">Vetter</a>
+        </td>
+        <td>
+            Vetter publishes free IP blocklists built only from attacks on its own servers: exploit probes, SSH, mail and admin login brute force, port scans and bad bots, ranked by evidence and rebuilt every hour. Plain-text, CSV, JSON and firewall-specific formats over 7, 30 and 90 days, no account needed, with setup guides for common firewalls, web servers and SIEMs. Search engine crawlers, CDNs and large shared networks are never listed.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://virusshare.com/" target="_blank">VirusShare</a>
         </td>
         <td>
