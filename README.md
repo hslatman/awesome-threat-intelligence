@@ -445,6 +445,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://myhackschool.com/tools/malicious-extension-lookup/" target="_blank">myhackschool Browser Extension IOC Dataset</a>
+        </td>
+        <td>
+            Open CC-BY-4.0 JSON/CSV feed of primary-source-verified malicious and supply-chain-compromised Chrome/Edge extension IDs.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="http://www.nothink.org">NoThink!</a>
         </td>
         <td>SNMP, SSH, Telnet Blacklisted IPs from Matteo Cantoni's Honeypots</td>
