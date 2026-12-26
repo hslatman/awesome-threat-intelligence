@@ -1168,6 +1168,14 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
             The open, distributed, machine and analyst-friendly threat intelligence repository. Made by and for incident responders.
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://zayron-x.co" target="_blank">ZAYRON-X</a>
+        </td>
+        <td>
+            Deterministic cyber threat intelligence platform and Streamable HTTP MCP server providing CISA SSVC v2.1 CVE triage, GitHub PoC verification, silent advisory mutation diffs, and 6-tool YARA-X static malware autopsy over commercial-clean sources (CISA KEV, CVE List v5, GHSA, OpenSSF Malicious Packages, MSRC, CERT-EU, Red Hat). Open-source MCP bridge on <a href="https://github.com/zayron-x/mcp" target="_blank">GitHub</a>.
+        </td>
+    </tr>
 </table>
 
 
