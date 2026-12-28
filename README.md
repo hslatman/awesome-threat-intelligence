@@ -1322,7 +1322,7 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
             Application for keeping feeds from FireHOL <a href="https://github.com/firehol/blocklist-ipsets" target="_blank">blocklist-ipsets</a> with IP addresses appearance history. HTTP-based API service is developed for search requests.
         </td>
     </tr>
-        <tr>
+    <tr>
         <td>
             <a href="https://firstsignalcyber.com/" target="_blank">FirstSignal: Cyber Intel</a>
         </td>
@@ -1330,7 +1330,7 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
             Private iPhone and Android app (free tier, no account) that tracks CISA KEV, ENISA EUVD, NVD, EPSS, and vendor security advisories for your chosen products, keeping your stack, watchlists, and alerts on your phone with no account needed.
         </td>
     </tr>
-<tr>
+    <tr>
         <td>
             <a href="https://github.com/byt3smith/Forager" target="_blank">Forager</a>
         </td>
