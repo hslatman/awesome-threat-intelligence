@@ -1396,6 +1396,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://www.infoseckit.com/" target="_blank">InfoSecKit</a>
+        </td>
+        <td>
+            Free browser-based toolkit with IOC extraction, IP and domain intelligence (RDAP, certificate transparency, URLhaus / VirusTotal / AbuseIPDB reputation), Sigma and YARA rule builders, and a command-line explainer mapped to MITRE ATT&amp;CK.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://www.fireeye.com/services/freeware/ioc-editor.html" target="_blank">IOC Editor</a>
         </td>
         <td>
@@ -1769,14 +1777,6 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
         </td>
         <td>
             The Threat Intelligence Quotient (TIQ) Test tool provides visualization and statistical analysis of TI feeds.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <a href="https://www.yara-x.com/" target="_blank">YARA.X</a>
-        </td>
-        <td>
-            Free browser-based toolkit with IOC extraction, IP and domain intelligence (RDAP, certificate transparency, URLhaus / VirusTotal / AbuseIPDB reputation), Sigma and YARA rule builders, and a command-line explainer mapped to MITRE ATT&amp;CK. Not affiliated with VirusTotal's YARA-X.
         </td>
     </tr>
     <tr>
