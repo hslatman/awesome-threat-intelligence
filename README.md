@@ -325,6 +325,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://ioc.waqasobeidy.com" target="_blank">ioc.waqasobeidy.com</a>
+        </td>
+        <td>
+            Free, open Agentic Offensive Framework (ARTEX, PentAGI, CAIRN, HexStrike) IoC feed updated every 30 minutes from 11 public and SOC-confirmed sources, with GeoIP/ASN enrichment, confidence tiers, REST API, EDL/CSV/STIX 2.1 exports, RSS, and a read-only MCP endpoint (/mcp).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://ipasis.com" target="_blank">IPASIS</a>
         </td>
         <td>
