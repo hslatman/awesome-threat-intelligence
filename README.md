@@ -701,6 +701,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://whoisfreaks.com/tools/whois/history/lookup" target="_blank">Whoisfreaks</a>
+        </td>
+        <td>
+            Current and historical WHOIS and DNS records, plus reverse WHOIS and subdomain lookups. WHOIS history goes back to 1985 and <a href="https://whoisfreaks.com/tools/dns/history/lookup" target="_blank">DNS history</a> to 2022. The web lookup tools are free, and the API includes 500 free credits on signup. Newly registered domain lists and phishing, malware and spam domain feeds are commercial.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Yara-Rules/rules" target="_blank">Yara-Rules</a>
         </td>
         <td>
@@ -1761,14 +1769,6 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
         </td>
         <td>
             The Threat Intelligence Quotient (TIQ) Test tool provides visualization and statistical analysis of TI feeds.
-        </td>
-    </tr>
-	<tr>
-        <td>
-            <a href="https://whoisfreaks.com/products/threat-intelligence-feed">WhoisFreaks Threat Intelligence Feeds</a>
-        </td>
-        <td>
-            Daily CSV feeds of phishing, malware and spam domains, plus VPN, proxy, Tor, bot and C2 IP addresses. Each feed page has a free sample download that needs no account. The full feeds are commercial.
         </td>
     </tr>
     <tr>
