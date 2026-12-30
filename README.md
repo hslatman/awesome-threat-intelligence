@@ -709,6 +709,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://whoisfreaks.com/products/newly-registered-domains" target="_blank">WhoisFreaks Newly Registered Domains</a>
+        </td>
+        <td>
+            A free daily list of 10,000 gTLD domains registered the previous day, as a CSV with no account or API key. Useful for spotting phishing and lookalike domains soon after registration. Full daily feeds are paid.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Yara-Rules/rules" target="_blank">Yara-Rules</a>
         </td>
         <td>
