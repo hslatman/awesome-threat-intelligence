@@ -1613,6 +1613,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://qusou.app/en/safety" target="_blank">QuSou</a>
+        </td>
+        <td>
+            Multilingual public Telegram OSINT search engine and TRC20/EVM/BTC scam-risk lookup across 761K+ public channels and groups (89.5M+ indexed posts, 13 languages) with 64-bit SimHash spam filtering. Includes an open-source Python CLI and MCP server on <a href="https://github.com/wygogogo19/qusou-mcp-cli" target="_blank">GitHub</a> and API docs at <a href="https://qusou.app/developers" target="_blank">qusou.app/developers</a>.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/aboutsecurity/rastrea2r" target="_blank">rastrea2r</a>
         </td>
         <td>
