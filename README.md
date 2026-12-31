@@ -523,6 +523,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://community.resilientx.com/cti" target="_blank">ResilientX Security Community</a>
+        </td>
+        <td>
+            ResilientX Security Community searches millions of malicious and suspicious IPs, domains, URLs and file hashes collected from 159 threat feeds. Each result shows how many feeds report the indicator, a confidence score and when it was last seen. Free, with no account needed.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://rstcloud.net/" target="_blank">RST Cloud Threat Intel Feed</a>
         </td>
         <td>
