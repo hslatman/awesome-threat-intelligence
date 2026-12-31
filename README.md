@@ -192,7 +192,7 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
             <a href="https://oti-labs.com/domain-intelligence-api" target="_blank">Domain Intelligence</a>
         </td>
         <td>
-            Single-call REST API aggregating DNS, WHOIS/RDAP, SSL/TLS, subdomain enumeration via Certificate Transparency logs (with DNS bruteforce fallback), and email-security posture (SPF/DMARC). Free tier; MIT-licensed open source.
+            Single-call REST API aggregating DNS, WHOIS/RDAP, SSL/TLS, subdomain enumeration via Certificate Transparency logs (with DNS bruteforce fallback), and email-security posture (SPF/DMARC). Free tier.
         </td>
     </tr>
     <tr>
