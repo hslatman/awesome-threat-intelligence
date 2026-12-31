@@ -149,6 +149,14 @@ A certain amount of (domain- or business-specific) analysis is necessary to crea
     </tr>
     <tr>
         <td>
+            <a href="https://darknetsearch.com/free-tools" target="_blank">DarknetSearch</a>
+        </td>
+        <td>
+            Counts leaked records associated with a company domain. A free report covering exposed accounts, infostealer activity and ransomware claims is available to a work email address on the same domain.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://dataplane.org/" target="_blank">DataPlane.org</a>
         </td>
         <td>
