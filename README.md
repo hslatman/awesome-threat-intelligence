@@ -709,6 +709,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
     </tr>
     <tr>
         <td>
+            <a href="https://whoisfreaks.com/tools/whois/history/lookup" target="_blank">WhoisFreaks</a>
+        </td>
+        <td>
+            Current and historical WHOIS and DNS records, plus reverse WHOIS and subdomain lookups. WHOIS history goes back to 1985 and <a href="https://whoisfreaks.com/tools/dns/history/lookup" target="_blank">DNS history</a> to 2022. A free account includes 500 credits for the web tools and API. A <a href="https://whoisfreaks.com/products/newly-registered-domains" target="_blank">daily list of 10,000 newly registered gTLD domains</a> is free as a CSV, with no account needed. The full daily feeds and the phishing, malware and spam domain feeds are paid.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Yara-Rules/rules" target="_blank">Yara-Rules</a>
         </td>
         <td>
