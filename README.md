@@ -731,6 +731,14 @@ Mrlooquer has created the first threat feed focused on systems with dual stack. 
             Free intelligence source for current and historical DNS information, finding other websites associated with certain IPs, and subdomain knowledge There is a <a href="https://app.validin.com/docs">free API for IP and domain intelligence</a> as well. 
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://ai2root.com/" target="_blank">AI2ROOT</a>
+        </td>
+        <td>
+            A CVE source limited to AI infrastructure and host-compromise records, with CISA KEV, EPSS and patch state. Publishes JSON, RSS and sitemap exports.
+        </td>
+    </tr>
 </table>
 
 ## Formats
