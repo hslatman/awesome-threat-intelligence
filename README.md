@@ -736,7 +736,7 @@ Mrlooquer has created the first threat feed focused on systems with dual stack. 
             <a href="https://sumlator.com/" target="_blank">Sumlator</a>
         </td>
         <td>
-            Free zero-login passive web and domain intelligence source covering raw HTML, HTTP headers, DNS, SPF/DMARC, TLS certificates, reverse IP/ASN footprints, Common Crawl backlinks, and CC BY 4.0 datasets (<a href="https://github.com/sumlator/sumlator-open-datasets" target="_blank">sumlator-open-datasets</a>), with a public REST API and read-only MCP server.
+            Free zero-login open web intelligence source uniting multi-source website rankings (19.5M+ domains / 9 sources / 238 countries), raw HTML, HTTP headers, DNS, SPF/DMARC, TLS certificates, reverse IP/ASN footprints, Common Crawl backlinks, and CC BY 4.0 datasets (<a href="https://github.com/sumlator/sumlator-open-datasets" target="_blank">sumlator-open-datasets</a>), with a public REST API and read-only MCP server.
         </td>
     </tr>
 </table>
