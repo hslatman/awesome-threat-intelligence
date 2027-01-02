@@ -1308,6 +1308,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/cybernitsua/davy-sandbox" target="_blank">Davy Sandbox</a>
+        </td>
+        <td>
+            Open-source, self-hosted malware and URL sandbox. Detonates files and phishing/ClickFix links in isolated VMs and disposable browsers, then feeds clean detonation data to your own AI model (or works offline with no AI).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/Neo23x0/Fenrir" target="_blank">Fenrir</a>
         </td>
         <td>
