@@ -731,6 +731,14 @@ Mrlooquer has created the first threat feed focused on systems with dual stack. 
             Free intelligence source for current and historical DNS information, finding other websites associated with certain IPs, and subdomain knowledge There is a <a href="https://app.validin.com/docs">free API for IP and domain intelligence</a> as well. 
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://sumlator.com/" target="_blank">Sumlator</a>
+        </td>
+        <td>
+            Free zero-login passive web and domain intelligence source covering raw HTML, HTTP headers, DNS, SPF/DMARC, TLS certificates, reverse IP/ASN footprints, Common Crawl backlinks, and CC BY 4.0 datasets (<a href="https://github.com/sumlator/sumlator-open-datasets" target="_blank">sumlator-open-datasets</a>), with a public REST API and read-only MCP server.
+        </td>
+    </tr>
 </table>
 
 ## Formats
