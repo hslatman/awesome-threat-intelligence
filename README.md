@@ -1267,6 +1267,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/Liebreich-Software/cra-sbom-guard-action" target="_blank">CRA SBOM Guard</a>
+        </td>
+        <td>
+            Zero-dependency offline GitHub Action (MIT) that generates CycloneDX 1.6 and SPDX 2.3 SBOMs across 7 lockfile formats and matches dependencies against pinned CISA KEV and ENISA EUVD vulnerability intelligence snapshots with SARIF 2.1.0 output.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/CrowdStrike/CrowdFMS" target="_blank">CrowdFMS</a>
         </td>
         <td>
