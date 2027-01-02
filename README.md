@@ -481,6 +481,14 @@ The primary goal of Malpedia is to provide a resource for rapid identification a
             OpenPhish receives URLs from multiple streams and analyzes them using its proprietary phishing detection algorithms. There are free and commercial offerings available.
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://www.opportify.ai" target="_blank">Opportify</a>
+        </td>
+        <td>
+            Opportify provides APIs that check an IP address, an email address or a whole sign-up, lead or form submission for fraud. Results include VPN, proxy, Tor and cloud connections, blocklist status, and disposable or undeliverable email addresses, with a risk score from 200 to 1000 and the reasons behind it. IP and email lists can be checked in batches. Requires an account and an API key.
+        </td>
+    </tr>
         <tr>
         <td>
             <a href="https://feed.seguranca-informatica.pt/index.php" target="_blank">0xSI_f33d</a>
