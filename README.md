@@ -980,6 +980,14 @@ Frameworks, platforms and services for collecting, analyzing, creating and shari
     </tr>
     <tr>
         <td>
+            <a href="https://nextrace.ai/" target="_blank">NexTrace</a>
+        </td>
+        <td>
+            NexTrace is a commercial threat intelligence service with a free plan (private preview, access on request). Analysts search it on the web, and AI assistants such as Claude and ChatGPT query it through a hosted, read-only MCP server. It covers threat reports, CVEs, actors, malware, IPs, domains and hunting queries, with dates and source links.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://ocsf.io/" target="_blank">Open Cybersecurity Schema Framework (OCSF)</a>
         </td>
         <td>
