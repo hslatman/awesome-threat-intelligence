@@ -1572,6 +1572,14 @@ All kinds of tools for parsing, creating and editing Threat Intelligence. Mostly
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/qmmughal/OpenScamDefense" target="_blank">OpenScamDefense</a>
+        </td>
+        <td>
+            Open-source (Apache-2.0), local-first scam and phishing triage engine with strictly offline URL/homograph/email/QR/text analysis, federated Ed25519-signed threat-intelligence bundles (STIX 2.1 / TAXII 2.1 / MISP), and offline OpenPhish, PhishTank, and URLhaus feed parsers.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/InQuest/omnibus" target="_blank">Omnibus</a>
         </td>
         <td>
